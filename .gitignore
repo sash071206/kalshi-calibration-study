@@ -1,0 +1,16 @@
+# downloaded data and generated output (re-created by the scripts)
+raw/
+meta/
+forecasts/
+results/
+results_forecast/
+results_recalibrated/
+*.csv
+*.parquet
+
+# Python / notebooks
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.env
+.DS_Store
