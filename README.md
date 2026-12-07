@@ -1,6 +1,8 @@
 # Well-Informed but Biased: Calibration, Forecast Information and Tradability in Kalshi's Daily Temperature Markets
 
-**Paper:** SSRN working paper (link to be added)
+**Paper:** [SSRN Working Paper No. 7758258](https://ssrn.com/abstract=7758258)
+
+[![SSRN](https://img.shields.io/badge/SSRN-7758258-blue)](https://ssrn.com/abstract=7758258)
 
 When a Kalshi contract trades at 30 cents, does the event really happen 30% of the time? Does the market know more than a public weather forecast? And can anyone profit from its mistakes after paying spreads and fees?
 
@@ -72,4 +74,4 @@ The benchmark is one public forecast made about a day earlier; traders may use n
 
 ## Paper
 
-*Well-Informed but Biased: Calibration, Forecast Information and Tradability in Kalshi's Daily Temperature Markets.* SSRN Working Paper, 2026 (link to be added).
+*Well-Informed but Biased: Calibration, Forecast Information and Tradability in Kalshi's Daily Temperature Markets.* SSRN Working Paper, December 2026. Available at https://ssrn.com/abstract=7758258
