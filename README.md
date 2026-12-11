@@ -1,6 +1,6 @@
 # Well-Informed but Biased: Calibration, Forecast Information and Tradability in Kalshi's Daily Temperature Markets
 
-**Paper:** [SSRN Working Paper No. 7758258](https://ssrn.com/abstract=7758258)
+**Paper:** [Read the PDF](Kalshi_Calibration_Paper.pdf) · [SSRN Working Paper No. 7758258](https://ssrn.com/abstract=7758258)
 
 [![SSRN](https://img.shields.io/badge/SSRN-7758258-blue)](https://ssrn.com/abstract=7758258)
 
